@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notes App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>
+                <span class="header-icon">📝</span>
+                My Notes
+            </h1>
+            <button class="create-btn" id="createBtn">
+                <span class="btn-icon">✏️</span>
+                Create New Note
+            </button>
+        </div>
+        
+        <div class="notes-container" id="notesContainer">
+            <div class="empty-state">
+                <div class="empty-state-icon">📋</div>
+                <h2>No notes yet</h2>
+                <p>Click "Create New Note" to get started</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast" id="toast">
+        <span>✓</span>
+        <span id="toastMessage">Note saved!</span>
+    </div>
+    
+    <script src="App.js"></script>
+</body>
+</html>
